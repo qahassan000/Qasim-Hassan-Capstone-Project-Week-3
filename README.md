@@ -72,7 +72,7 @@ Three classifiers were trained — **Logistic Regression**, **Random Forest**, a
 
 ---
 
-## What This Analysis Does NOT Tell Us
+## What This Analysis Does Not Tell Us
 
 - **Why any individual customer churned.** The model identifies statistical risk factors, not the specific reason (a competitor's offer, a bad support experience, a life change) behind any one customer's decision.
 - **Whether these risk factors will hold next quarter.** Churn drivers can shift as TeleConnect's competitors, pricing, or service quality change — this model should be retrained periodically, not treated as permanent.
@@ -111,12 +111,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn scipy xgboost imbalance
 - Python 3.9+ required
 - Random seed is fixed (`random_state=42`) throughout — results are fully reproducible
 - Execution time: approximately 30–45 seconds on a standard laptop
-
----
-
-## Reasoning, Not Just Code
-
-Every decision in the notebook is documented in a markdown cell before the code that implements it. Class imbalance is treated as a first-class concern from Part A2 onward — flagged before modelling begins, then demonstrated concretely in Part C with a naive baseline that fails despite high accuracy. Recall is chosen over Accuracy as the headline metric, and the reasoning (cost asymmetry between False Negatives and False Positives) is explained rather than asserted. Statistical tests (Chi-Square, Welch's t-test) are used to separate real patterns from noise, and their results — significant or not — are reported honestly. Feature importance is interpreted in plain business language for David Chen, not left as a raw chart. Limitations are treated as part of the deliverable, not an afterthought: what the model can and cannot tell David is stated explicitly so the Retention team knows exactly how much weight to put on it.
 
 ---
 
