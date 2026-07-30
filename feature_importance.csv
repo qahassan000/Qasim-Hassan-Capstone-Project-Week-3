@@ -1,0 +1,11 @@
+feature,importance
+Contract_One year,0.1800181269194417
+MonthlyCharges,0.13170225854102183
+tenure,0.13013451602240164
+Contract_Two year,0.11704376720452153
+TotalCharges,0.11595053122351781
+InternetService_Fiber optic,0.04363367593818687
+PaymentMethod_Electronic check,0.029078534483533095
+OnlineSecurity_Yes,0.02533471570941935
+TechSupport_Yes,0.022723686025632926
+Partner,0.018986069363565655
